@@ -20,22 +20,6 @@
 
 </div>
 
-<!-- ========================= -->
-
-<!--        NAVIGATION         -->
-
-<!-- ========================= -->
-
-<p align="center">
-  <a href="#-about-me">About</a> •
-  <a href="#️-currently-in-orbit">Currently</a> •
-  <a href="#-experience--education">Experience</a> •
-  <a href="#-languages--tools">Stack</a> •
-  <a href="#️-architecture--patterns">Architecture</a> •
-  <a href="#-github-stats">Stats</a> •
-  <a href="#-connect-with-me">Connect</a>
-</p>
-
 <img src="space-divider.svg" width="100%" alt=""/>
 
 ## 🌌 About Me
