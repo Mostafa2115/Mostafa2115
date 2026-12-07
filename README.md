@@ -14,13 +14,14 @@
 
 <img src="https://img.shields.io/badge/Open_to_Work-Internships_%26_Junior_Backend_Roles-ffffff?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Location-Egypt-ffffff?style=for-the-badge"/>
-<img src="https://komarev.com/ghpvc/?username=Mostafa2115&label=Profile%20views&color=ffffff&style=flat"/>
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=Mostafa2115&label=Profile%20views&color=000000&style=flat"/>
+</div>
 
 <p><i>Exploring the backend universe — one API at a time. 🚀</i></p>
 
 </div>
 
-<img src="space-divider.svg" width="100%" alt=""/>
 
 ## 🌌 About Me
 
@@ -32,7 +33,6 @@
 >
 > Open to **internships, freelance opportunities, and junior backend/.NET roles**.
 
-<img src="space-divider.svg" width="100%" alt=""/>
 
 ## 🛰️ Currently in Orbit
 
@@ -40,18 +40,6 @@
 - 🌱 Learning **System Design**, **.NET 11 / C# 15**, and **Docker & DevOps**
 - 💬 Ask me about **C#**, **ASP.NET Core**, **EF Core**, **Clean Architecture**, **SQL Server**
 
-<img src="space-divider.svg" width="100%" alt=""/>
-
-## 💼 Experience & Education
-
-| Role | Organization |
-|---|---|
-| Backend AI Engineering Intern | FlyRank.ai |
-| Full-Stack .NET Trainee | DEPI — Digital Egypt Pioneers Initiative |
-| Technical Training | ITI Zagazig |
-| Computer Science Student, Level 4 | Zagazig University |
-
-<img src="space-divider.svg" width="100%" alt=""/>
 
 ## 🪐 Languages & Tools
 
@@ -112,7 +100,6 @@
 
 </div>
 
-<img src="space-divider.svg" width="100%" alt=""/>
 
 ## 🏗️ Architecture & Patterns
 
@@ -130,7 +117,6 @@
 
 </div>
 
-<img src="space-divider.svg" width="100%" alt=""/>
 
 ## 🌠 GitHub Stats
 
@@ -144,7 +130,6 @@
 
 </div>
 
-<img src="space-divider.svg" width="100%" alt=""/>
 
 ## 📡 Connect with Me
 
