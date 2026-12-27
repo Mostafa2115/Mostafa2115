@@ -16,7 +16,6 @@
 </div>
 
 
-<div align="center">
 
 <div align="center">
 
@@ -24,12 +23,7 @@
 
 <img src="https://github-readme-stats.shion.dev/api?username=Mostafa2115&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&border_color=333333&hide_border=false&include_all_commits=true&count_private=true" width="365"/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Mostafa2115&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&border_color=333333&hide_border=false&layout=compact" width="365"/>
 
 </div>
-
-</div>
-
-<img src="squares-divider.svg" width="100%" alt=""/>
 
 
