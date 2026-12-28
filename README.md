@@ -6,7 +6,7 @@
 
 </div>
 
-<img src="squares-divider.svg" width="100%" alt=""/>
+<!-- <img src="squares-divider.svg" width="100%" alt=""/> -->
 
 
 <div align="center">
