@@ -6,16 +6,7 @@
 
 </div>
 
-<img src="squares-divider.svg" width="100%" alt=""/>
-
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mostafa2115&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=1a1a1a&title_color=ffffff&hide_border=true" alt="Contribution Activity Graph" width="100%"/>
-
-</div>
-
-
+<!-- <img src="squares-divider.svg" width="100%" alt=""/> -->
 
 <div align="center">
 
@@ -25,5 +16,15 @@
 
 
 </div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mostafa2115&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=1a1a1a&title_color=ffffff&hide_border=true" alt="Contribution Activity Graph" width="100%"/>
+
+</div>
+
+
+
+
 
 
